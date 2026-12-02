@@ -20,7 +20,7 @@ theme: uncover
     - Uniformisation
 
 ---
-  
+   
 ## Hébergement 
 
 __Checklist :__
