@@ -46,7 +46,7 @@ __Checklist :__
 
 __Checklist :__   
   
-    - S'approprier l'image de fond
+    - S'approprier l'image de fond     
     - Récupérer le code
     - Fonctionnabilité des liens
     
