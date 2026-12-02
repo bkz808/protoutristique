@@ -45,7 +45,7 @@ __Checklist :__
 ## Uniformisation 
 
 __Checklist :__
-
+  
     - S'approprier l'image de fond
     - Récupérer le code
     - Fonctionnabilité des liens
