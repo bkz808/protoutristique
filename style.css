@@ -5,19 +5,23 @@
 body{
     color: green;
 }
-h1{
+h1,
+h2
+{
     text-align: center;
     font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
     margin-bottom: 30px;
-
-    
+    display: block;    
 }
+
 header{
     background-color: yellow;
 }
+
 .element1{
     background-color: yellow;
     height: 20vh;
+    /* height: 50vh; */
     width: 100vw;
 }
 
@@ -26,13 +30,16 @@ header{
     height: 25vh;
     width: 100vw;
 }
-.element3{
+.element3
+{
     background-color: red;
     height: 40vh;
+    /* height: 25vh; */
     width: 100vw;
 }
 
-a{
+a
+{
     margin: 3;
     text-align: center;
     color: green;    
@@ -61,4 +68,80 @@ body {
     background-position: center;
     overflow: hidden;
     opacity: 0.7;
+}
+
+main
+{
+    position: absolute;
+    top: 25vh;
+    padding: 2.5vw;
+}
+
+.divFlex 
+{
+    align-items: center;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+
+
+.ContentInside
+{
+    width: 20vw;
+    height: 60vh;
+    background-color: blanchedalmond;
+    border: 1px sandybrown solid;
+    border-radius: 1vw;
+}
+
+.Content
+{
+    display: flex;
+    gap: 15px;
+    justify-content: space-between;
+    width: 85vw;
+}
+
+.BigFlatRectangle
+{
+    padding: 2.5 0;
+}
+
+.Content img
+{
+    width: auto;
+    height: 35%;
+}
+
+#AviancaImg
+{
+    height: 25vh;
+    width: auto;
+}
+
+.Trip
+{
+    width: 80vw;
+    height: 60vh;
+    background-color: blanchedalmond;
+    border: 1px sandybrown solid;
+    border-radius: 1vw;
+
+    margin: 5vh auto;
+    padding: 1vh 1vw;
+}
+
+.ImageS
+{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1vw;
+}
+
+.ImageS img 
+{
+    height: 35vh;
+    width: auto;
 }
