@@ -49,7 +49,7 @@ __Checklist :__
     - S'approprier l'image de fond
     - Récupérer le code
     - Fonctionnabilité des liens
-
+    
 ---
 
 ## Problème rencontré 
