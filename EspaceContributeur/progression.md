@@ -50,7 +50,7 @@ __Checklist :__
     - Récupérer le code
     - Fonctionnabilité des liens
     
----
+---   
 
 ## Problème rencontré 
     
